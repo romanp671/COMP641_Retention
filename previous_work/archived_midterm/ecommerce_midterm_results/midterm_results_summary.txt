@@ -1,0 +1,56 @@
+COMP 641 | E-Commerce Customer Retention | Exploratory Midterm Results
+====================================================================
+Data source: E Commerce Dataset.xlsx / E Comm sheet
+Customers: 5,630
+Customers who churned (Churn=1): 948 (16.8%)
+Customers who stayed (Churn=0): 4,682
+Outcome: Churn (0 = retained; 1 = churned)
+Holdout evaluation: 4,222 training / 1,408 testing; stratified split, seed=42
+
+LOGISTIC REGRESSION — HOLDOUT EVALUATION
+Accuracy:          0.886
+Precision (churn): 0.724
+Recall (churn):    0.519
+F1 (churn):        0.604
+ROC AUC:           0.880
+Average precision: 0.666
+Majority-class baseline accuracy: 0.832
+
+RISK RANKING
+Top 20% of test customers: 282
+Churn cases found in top 20%: 161 / 237 (67.9%)
+Random top-20% benchmark: about 20% of churn cases (in expectation)
+
+K-MEANS SEGMENTS (k=3; outcome excluded from clustering)
+Group 1: 1,353 customers, 478 churned, 35.3% churn
+Group 2: 1,337 customers, 90 churned, 6.7% churn
+Group 3: 2,940 customers, 380 churned, 12.9% churn
+
+TOP PERMUTATION IMPORTANCE (average precision decrease)
+  Tenure: +0.3094
+  Complain: +0.1628
+  PreferedOrderCat: +0.1361
+  NumberOfAddress: +0.0971
+  CashbackAmount: +0.0525
+  NumberOfDeviceRegistered: +0.0414
+  CityTier: +0.0343
+
+MISSING VALUES (top columns)
+  DaySinceLastOrder: 307
+  OrderAmountHikeFromlastYear: 265
+  Tenure: 264
+  OrderCount: 258
+  CouponUsed: 256
+  HourSpendOnApp: 255
+  WarehouseToHome: 251
+  CityTier: 0
+  Complain: 0
+  NumberOfAddress: 0
+
+HOW TO DISCUSS THESE RESULTS
+- Risk ranking is a prioritization experiment, not a tested retention intervention.
+- Clusters are groups found from customer characteristics; they are not automatically useful business segments.
+- Feature importance indicates predictive usefulness, not proof of cause-and-effect.
+- This public workbook does not document collection dates or prove present-day generalization.
+- The model uses contemporaneous features; timeline and potential leakage should be checked before real-world deployment.
+- Gender, MaritalStatus, and CustomerID were excluded from prediction.

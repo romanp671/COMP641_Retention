@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="777.6pt" height="437.4pt" viewBox="0 0 777.6 437.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-02T15:21:00.284960</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 437.4 
+L 777.6 437.4 
+L 777.6 0 
+L 0 0 
+z
+" style="fill: #e1e5e8"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 124.416 349.92 
+L 730.944 349.92 
+L 730.944 104.976 
+L 124.416 104.976 
+z
+" style="fill: #eef0f2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 124.416 349.92 
+L 124.416 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="124.416" y="367.928301" transform="rotate(-0 124.416 367.928301)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 245.7216 349.92 
+L 245.7216 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="245.7216" y="367.928301" transform="rotate(-0 245.7216 367.928301)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 367.0272 349.92 
+L 367.0272 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="367.0272" y="367.928301" transform="rotate(-0 367.0272 367.928301)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 488.3328 349.92 
+L 488.3328 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="488.3328" y="367.928301" transform="rotate(-0 488.3328 367.928301)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 609.6384 349.92 
+L 609.6384 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="609.6384" y="367.928301" transform="rotate(-0 609.6384 367.928301)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 730.944 349.92 
+L 730.944 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #61707c" x="730.944" y="367.928301" transform="rotate(-0 730.944 367.928301)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #26323d" x="427.68" y="391.503555" transform="rotate(-0 427.68 391.503555)">Customers contacted, highest risk first (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 124.416 349.92 
+L 730.944 349.92 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="353.92415" transform="rotate(-0 114.416 353.92415)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <path d="M 124.416 300.9312 
+L 730.944 300.9312 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="304.93535" transform="rotate(-0 114.416 304.93535)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <path d="M 124.416 251.9424 
+L 730.944 251.9424 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="255.94655" transform="rotate(-0 114.416 255.94655)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_19">
+      <path d="M 124.416 202.9536 
+L 730.944 202.9536 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="206.95775" transform="rotate(-0 114.416 206.95775)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_21">
+      <path d="M 124.416 153.9648 
+L 730.944 153.9648 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="157.96895" transform="rotate(-0 114.416 157.96895)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_23">
+      <path d="M 124.416 104.976 
+L 730.944 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #26323d" x="114.416" y="108.98015" transform="rotate(-0 114.416 108.98015)">100</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #26323d" x="81.311996" y="227.448" transform="rotate(-90 81.311996 227.448)">Actual churn cases identified (%)</text>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <path d="M 124.416 349.92 
+L 126.137461 349.92 
+L 126.424371 348.132088 
+L 131.301843 348.132088 
+L 131.588753 346.344175 
+L 139.048416 346.344175 
+L 139.335326 344.556263 
+L 139.909147 344.556263 
+L 140.196057 342.76835 
+L 141.056787 342.76835 
+L 141.343697 340.980438 
+L 143.638978 340.980438 
+L 143.925888 339.192526 
+L 151.385552 339.192526 
+L 151.672462 337.404613 
+L 151.959372 337.404613 
+L 152.246282 335.616701 
+L 153.680833 335.616701 
+L 153.967743 333.828788 
+L 155.115383 333.828788 
+L 155.402293 332.040876 
+L 157.123754 332.040876 
+L 157.410664 330.252964 
+L 157.697574 330.252964 
+L 157.984484 328.465051 
+L 168.887069 328.465051 
+L 169.173979 326.677139 
+L 174.338361 326.677139 
+L 174.625272 324.889226 
+L 179.789654 324.889226 
+L 180.076564 323.101314 
+L 189.831508 323.101314 
+L 190.118418 321.313401 
+L 191.839879 321.313401 
+L 192.126789 319.525489 
+L 192.413699 319.525489 
+L 192.700609 317.737577 
+L 194.13516 317.737577 
+L 194.42207 315.949664 
+L 195.2828 315.949664 
+L 195.569711 314.161752 
+L 196.430441 314.161752 
+L 196.717351 312.373839 
+L 199.299542 312.373839 
+L 199.586452 310.585927 
+L 202.742464 310.585927 
+L 203.029374 308.798015 
+L 204.463924 308.798015 
+L 204.750834 307.010102 
+L 207.333026 307.010102 
+L 207.619936 305.22219 
+L 207.906846 305.22219 
+L 208.193756 303.434277 
+L 209.341396 303.434277 
+L 209.628307 301.646365 
+L 213.071228 301.646365 
+L 213.358138 299.858453 
+L 216.80106 299.858453 
+L 217.37488 296.282628 
+L 218.52252 296.282628 
+L 218.80943 294.494715 
+L 227.129824 294.494715 
+L 227.703644 290.918891 
+L 228.851285 290.918891 
+L 229.138195 289.130978 
+L 229.712015 289.130978 
+L 229.998925 287.343066 
+L 238.893139 287.343066 
+L 239.180049 285.555153 
+L 240.32769 285.555153 
+L 240.6146 283.767241 
+L 250.369544 283.767241 
+L 250.656454 281.979328 
+L 250.943364 281.979328 
+L 251.230274 280.191416 
+L 251.517184 280.191416 
+L 251.804095 278.403504 
+L 253.812465 278.403504 
+L 254.099376 276.615591 
+L 258.116117 276.615591 
+L 258.403027 274.827679 
+L 259.837578 274.827679 
+L 260.124488 273.039766 
+L 264.14123 273.039766 
+L 264.42814 271.251854 
+L 268.444882 271.251854 
+L 268.731792 269.463942 
+L 270.740163 269.463942 
+L 271.027073 267.676029 
+L 272.461623 267.676029 
+L 272.748534 265.888117 
+L 279.347466 265.888117 
+L 279.634377 264.100204 
+L 281.642747 264.100204 
+L 282.216568 260.52438 
+L 286.80713 260.52438 
+L 287.09404 258.736467 
+L 289.676231 258.736467 
+L 289.963141 256.948555 
+L 294.266793 256.948555 
+L 294.553703 255.160642 
+L 297.709714 255.160642 
+L 297.996624 253.37273 
+L 303.734827 253.37273 
+L 304.308647 249.796905 
+L 309.186119 249.796905 
+L 309.473029 248.008993 
+L 310.33376 248.008993 
+L 310.62067 246.22108 
+L 315.498142 246.22108 
+L 315.785052 244.433168 
+L 322.670895 244.433168 
+L 322.957805 242.645255 
+L 324.679266 242.645255 
+L 325.253086 239.069431 
+L 330.417468 239.069431 
+L 330.704378 237.281518 
+L 330.991289 237.281518 
+L 331.278199 235.493606 
+L 332.999659 235.493606 
+L 333.28657 233.705693 
+L 337.016401 233.705693 
+L 337.303311 231.917781 
+L 344.476064 231.917781 
+L 344.762974 230.129869 
+L 346.484435 230.129869 
+L 346.771345 228.341956 
+L 355.952469 228.341956 
+L 356.526289 224.766131 
+L 358.24775 224.766131 
+L 358.53466 222.978219 
+L 359.395391 222.978219 
+L 359.682301 221.190307 
+L 362.838312 221.190307 
+L 363.125222 219.402394 
+L 363.412132 219.402394 
+L 363.699043 217.614482 
+L 368.576515 217.614482 
+L 368.863425 215.826569 
+L 378.331459 215.826569 
+L 378.618369 214.038657 
+L 379.192189 214.038657 
+L 379.479099 212.250745 
+L 394.398426 212.250745 
+L 394.685336 210.462832 
+L 396.693707 210.462832 
+L 396.980617 208.67492 
+L 399.849718 208.67492 
+L 400.136628 206.887007 
+L 404.72719 206.887007 
+L 405.30101 203.311182 
+L 407.022471 203.311182 
+L 407.596291 199.735358 
+L 415.629775 199.735358 
+L 415.916685 197.947445 
+L 423.663258 197.947445 
+L 423.950168 196.159533 
+L 437.721854 196.159533 
+L 438.008764 194.37162 
+L 439.156405 194.37162 
+L 439.443315 192.583708 
+L 440.877866 192.583708 
+L 441.164776 190.795796 
+L 444.894607 190.795796 
+L 445.181518 189.007883 
+L 452.928091 189.007883 
+L 453.215001 187.219971 
+L 458.953203 187.219971 
+L 459.240114 185.432058 
+L 462.396125 185.432058 
+L 462.683035 183.644146 
+L 463.830675 183.644146 
+L 464.117586 181.856234 
+L 470.429608 181.856234 
+L 470.716518 180.068321 
+L 475.30708 180.068321 
+L 475.593991 178.280409 
+L 479.610732 178.280409 
+L 479.897642 176.492496 
+L 483.340564 176.492496 
+L 483.627474 174.704584 
+L 485.635845 174.704584 
+L 485.922755 172.916672 
+L 490.226407 172.916672 
+L 490.513317 171.128759 
+L 491.947868 171.128759 
+L 492.234778 169.340847 
+L 530.967644 169.340847 
+L 531.254554 167.552934 
+L 535.845116 167.552934 
+L 536.132026 165.765022 
+L 538.714218 165.765022 
+L 539.001128 163.977109 
+L 542.157139 163.977109 
+L 542.444049 162.189197 
+L 543.8786 162.189197 
+L 544.16551 160.401285 
+L 549.042982 160.401285 
+L 549.329892 158.613372 
+L 549.903712 158.613372 
+L 550.190623 156.82546 
+L 551.912083 156.82546 
+L 552.198993 155.037547 
+L 557.363376 155.037547 
+L 557.650286 153.249635 
+L 565.970679 153.249635 
+L 566.257589 151.461723 
+L 573.143432 151.461723 
+L 573.430342 149.67381 
+L 583.185287 149.67381 
+L 583.472197 147.885898 
+L 586.915118 147.885898 
+L 587.202028 146.097985 
+L 587.775849 146.097985 
+L 588.062759 144.310073 
+L 607.285737 144.310073 
+L 607.572647 142.522161 
+L 613.59776 142.522161 
+L 613.88467 140.734248 
+L 615.03231 140.734248 
+L 615.31922 138.946336 
+L 618.188322 138.946336 
+L 618.475232 137.158423 
+L 623.352704 137.158423 
+L 623.639614 135.370511 
+L 626.221805 135.370511 
+L 626.508715 133.582599 
+L 626.795625 133.582599 
+L 627.082535 131.794686 
+L 642.288772 131.794686 
+L 642.575682 130.006774 
+L 650.609166 130.006774 
+L 650.896076 128.218861 
+L 652.330626 128.218861 
+L 652.617536 126.430949 
+L 652.904447 126.430949 
+L 653.191357 124.643036 
+L 657.495009 124.643036 
+L 657.781919 122.855124 
+L 664.093941 122.855124 
+L 664.380851 121.067212 
+L 672.701245 121.067212 
+L 672.988155 119.279299 
+L 680.734728 119.279299 
+L 681.021639 117.491387 
+L 687.333661 117.491387 
+L 687.620571 115.703474 
+L 689.342032 115.703474 
+L 689.628942 113.915562 
+L 690.489673 113.915562 
+L 690.776583 112.12765 
+L 720.902146 112.12765 
+L 721.189056 110.339737 
+L 721.475966 110.339737 
+L 721.762876 108.551825 
+L 722.910517 108.551825 
+L 723.197427 106.763912 
+L 728.935629 106.763912 
+L 729.222539 104.976 
+L 730.944 104.976 
+L 730.944 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #51677d; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 124.416 349.92 
+L 730.944 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #61707c; stroke-width: 1.4"/>
+   </g>
+   <g id="line2d_27">
+    <path d="M 245.7216 349.92 
+L 245.7216 104.976 
+" clip-path="url(#p19557983b4)" style="fill: none; stroke: #d6dce0; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <g id="patch_3">
+     <path d="M 151.70976 161.513701 
+L 279.615698 161.513701 
+Q 287.865698 161.513701 287.865698 153.263701 
+L 287.865698 129.4704 
+Q 287.865698 121.2204 279.615698 121.2204 
+L 151.70976 121.2204 
+Q 143.45976 121.2204 143.45976 129.4704 
+L 143.45976 153.263701 
+Q 143.45976 161.513701 151.70976 161.513701 
+z
+" style="fill: #e1e5e8; stroke: #d6dce0; stroke-width: 0.8; stroke-linejoin: miter"/>
+    </g>
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; fill: #26323d" transform="translate(151.70976 138.201113)">TOP 20% OF CUSTOMERS</text>
+    <text style="font-weight: 600; font-size: 11px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; fill: #26323d" transform="translate(151.70976 150.226347)">27.0% of churn cases</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mdbdc92ae0e" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #e1e5e8; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p19557983b4)">
+     <use xlink:href="#mdbdc92ae0e" x="245.7216" y="283.767241" style="fill: #b18b68; stroke: #e1e5e8; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_28">
+     <path d="M 615.040875 320.807891 
+L 625.040875 320.807891 
+L 635.040875 320.807891 
+" style="fill: none; stroke: #51677d; stroke-width: 3; stroke-linecap: square"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: start" x="643.040875" y="324.307891" transform="rotate(-0 643.040875 324.307891)">Prediction model</text>
+    </g>
+    <g id="line2d_29">
+     <path d="M 615.040875 335.315508 
+L 625.040875 335.315508 
+L 635.040875 335.315508 
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #61707c; stroke-width: 1.4"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: start" x="643.040875" y="338.815508" transform="rotate(-0 643.040875 338.815508)">Random selection</text>
+    </g>
+   </g>
+  </g>
+  <g id="patch_4">
+   <path d="M 0 9.6228 
+L 777.6 9.6228 
+L 777.6 -0 
+L 0 -0 
+z
+" style="fill: #536579"/>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #26323d" x="46.656" y="50.032625" transform="rotate(-0 46.656 50.032625)">Can we identify churn cases more efficiently?</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10.5px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #61707c" x="46.656" y="71.196281" transform="rotate(-0 46.656 71.196281)">Cumulative gains · customers ranked by predicted churn risk on the test set</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 8.5px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #61707c" x="46.656" y="413.343" transform="rotate(-0 46.656 413.343)">COMP 641   /   CUSTOMER RETENTION   /   BULGARIAN TELECOM</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'Segoe UI', 'Aptos', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #61707c" x="738.72" y="413.343" transform="rotate(-0 738.72 413.343)">Lift vs random at 20%: 1.35×</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p19557983b4">
+   <rect x="124.416" y="104.976" width="606.528" height="244.944"/>
+  </clipPath>
+ </defs>
+</svg>
